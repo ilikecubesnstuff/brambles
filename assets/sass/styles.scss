@@ -263,6 +263,104 @@ article {
     }
 }
 
+.post-toc {
+    float: left;
+    position: sticky;
+    top: 1.25rem;
+    box-sizing: border-box;
+    width: 16rem;
+    max-height: calc(100vh - 2.5rem);
+    overflow-y: auto;
+    margin: 0 0 0 calc(-16rem - 2rem);
+    padding: 0.75rem;
+    background-color: #fff;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.15);
+    color: #666666;
+
+    a {
+        color: #666666;
+        text-decoration: none;
+        transition: color 0.12s ease-in;
+
+        &:hover,
+        &:focus-visible {
+            color: black;
+            text-decoration: none;
+        }
+    }
+
+    .toc-title {
+        display: block;
+        margin: 0 0 0.5rem 0;
+        color: black;
+        font-weight: bold;
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .toc-links {
+        font-size: 0.85rem;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+
+        ul {
+            margin: 0;
+            padding: 0 0 0 0.75rem;
+            list-style: none;
+            border-left: 1px solid #cccccc;
+        }
+
+        > ul {
+            padding-left: 0;
+            border-left: 0;
+        }
+
+        li {
+            margin: 0.5rem 0;
+        }
+    }
+}
+
+.post-toc-mobile {
+    display: none;
+}
+
+@media (max-width: 72rem) {
+    .post-toc {
+        float: none;
+        position: static;
+        width: auto;
+        max-height: none;
+        overflow: visible;
+        margin: 10px 0 0;
+        padding: 0;
+        background-color: transparent;
+        box-shadow: none;
+        color: black;
+    }
+
+    .post-toc-desktop {
+        display: none;
+    }
+
+    .post-toc-mobile {
+        display: block;
+        padding: 0.6rem 0.75rem;
+        background-color: #fff;
+        box-shadow: 0 0 8px rgba(0, 0, 0, 0.15);
+
+        summary {
+            color: $link-color;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .toc-title {
+            padding-top: 0.5rem;
+        }
+    }
+}
+
 .tags {
     margin: 0;
     padding: 0;

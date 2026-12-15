@@ -1,0 +1,15 @@
+{{- $tableOfContents := .TableOfContents -}}
+{{- if strings.Contains $tableOfContents "<li>" -}}
+<aside class="post-toc" aria-label="Table of contents">
+  <div class="post-toc-desktop">
+    <a class="toc-title" href="#post-title">{{ .Title }}</a>
+    {{ replace $tableOfContents `id="TableOfContents"` `class="toc-links"` | safeHTML }}
+  </div>
+
+  <details class="post-toc-mobile">
+    <summary>Table of contents</summary>
+    <a class="toc-title" href="#post-title">{{ .Title }}</a>
+    {{ replace $tableOfContents `id="TableOfContents"` `class="toc-links"` | safeHTML }}
+  </details>
+</aside>
+{{- end -}}
