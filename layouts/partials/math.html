@@ -2,10 +2,11 @@
   MathJax = {
     tex: {
       displayMath: [['\\[', '\\]'], ['$$', '$$']],  // block
-      inlineMath: [['\\(', '\\)'], ['$', '$']]      // inline
+      inlineMath: [['\\(', '\\)'], ['$', '$']],     // inline
+      packages: {'[+]': ['physics', 'html']},
     },
     loader:{
-      load: ['ui/safe']
+      load: ['ui/safe', '[tex]/physics', '[tex]/html']
     },
   };
 </script>
