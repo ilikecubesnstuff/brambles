@@ -19,7 +19,7 @@
   {{- if or ($pag.HasPrev) ($pag.HasNext) -}}
   <div class="page-buttons">
     {{- if $pag.HasPrev -}}
-    <a href="{{ .Permalink }}page/{{ $pag.Prev.PageNumber }}/">
+    <a href="{{ $pag.Prev.URL }}">
       <div class="previous button">
         &larr; Newer
       </div>
@@ -29,7 +29,7 @@
     {{- end -}}
 
     {{- if $pag.HasNext -}}
-    <a href="{{ .Permalink }}page/{{ $pag.Next.PageNumber }}/">
+    <a href="{{ $pag.Next.URL }}">
       <div class="next button">
         Older &rarr;
       </div>
