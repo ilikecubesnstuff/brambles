@@ -51,17 +51,10 @@ if (navigator && navigator.clipboard) {
 function positionButtons() {
   codeBlockButtonPairs.forEach(({ codeBlock, button }) => {
     const rect = codeBlock.getBoundingClientRect();
-    const codeBlockStyle = window.getComputedStyle(codeBlock.parentNode);
-    const buttonStyle = window.getComputedStyle(button);
     const articleStyle = window.getComputedStyle(document.querySelector('article'));
 
-    const horizontalShift = parseFloat(codeBlockStyle.getPropertyValue('padding-left').slice(0, -2)) +
-        parseFloat(buttonStyle.getPropertyValue('width').slice(0, -2)) +
-        2 * parseFloat(articleStyle.getPropertyValue('padding-left').slice(0, -2)) +
-        -0.8;  // Weird correction term, not sure what's up with this.
-    console.log(`horizontalShift: ${horizontalShift}`);
     button.style.top  = `${window.scrollY + rect.top - 20.3}px`;
-    button.style.left = `${window.scrollX + rect.left - horizontalShift}px`;
+    button.style.left = `${window.scrollX + codeBlock.parentNode.getBoundingClientRect().right + parseFloat(articleStyle.paddingRight) * 2}px`;
   });
 }
 
