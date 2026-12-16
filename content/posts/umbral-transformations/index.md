@@ -5,7 +5,7 @@ format:
 parent: null
 title: Umbral Transforms
 deck: 'Going from infinitesimals to finite differences...'
-date: '2026-12-15T00:00:00+01:00'
+date: '2026-12-16T00:00:00+01:00'
 tags: []
 execute:
   echo: true
@@ -914,7 +914,7 @@ $$
   \phantom{0-}1 \quad \phantom{0}-7 \quad \phantom{-}21 \quad -35 \quad \phantom{-}35 \quad -21 \quad \phantom{0-}7 \quad \phantom{0}-1
 \end{gather}
 $$
-Well, it's *almost* Pascal's triangle---we instead have these lines of negatives every other diagonal as we go down and to the right.
+Well, it's *almost* Pascal's triangle{{% sidenote %}}[A130595](https://oeis.org/A130595) on OEIS.{{% /sidenote %}}---we instead have these lines of negatives every other diagonal as we go down and to the right.
 This triangle follows a rule *almost* as simple as Pascal's triangle.
 Instead of adding the two entries above, we subtract the left one from the right.
 Well, that's exactly what the forward difference operator is doing, isn't it?
