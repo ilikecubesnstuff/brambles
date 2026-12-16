@@ -308,11 +308,10 @@ article {
             padding: 0 0 0 0.75rem;
             list-style: none;
             border-left: 1px solid #cccccc;
-        }
 
-        > ul {
-            padding-left: 0;
-            border-left: 0;
+            ul {
+                font-size: 0.8rem;
+            }
         }
 
         li {
