@@ -3,7 +3,7 @@ title: About
 deck: May the wary but courageous wanderer, through the brambled bed of the forest of knowledge, find and savour the sweetest berries.
 ---
 
-This blog spawned out of my friend, author of [Thoughts From A Lake](https://lekhbhatia.github.io/), pushing me create something similar. Historically, I have had many random, tangential explorations I would often discuss with friends, but never really documented them. This blog is an attempt to consolidate those ramblings.
+This blog spawned out of my friend, author of [Thoughts by the Lake](https://lekhbhatia.github.io/), pushing me create something similar. Historically, I have had many random, tangential explorations I would often discuss with friends, but never really documented them. This blog is an attempt to consolidate those ramblings.
 
 I enjoy puzzles and abstractions, so my posts will often operate in that space.
 
