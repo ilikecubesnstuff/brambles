@@ -1,0 +1,35 @@
+[output]
+# Dimensions are in SVG units.
+width = 1000
+height = 80
+margin = 0
+
+[envelope]
+edgeHeight = 2
+
+[continuous]
+color = "#bc0110"
+offset = 17
+amplitude = 34
+frequency = 16
+octaves = 3
+persistence = 0.8
+samples = 512
+
+[trapezoidal]
+color = "#8333ba"
+offset = 20
+amplitude = 40
+frequency = 64
+octaves = 3
+persistence = 0.8
+steps = 64
+
+[discrete]
+color = "#0a58d4"
+offset = 20
+amplitude = 40
+frequency = 128
+octaves = 3
+persistence = 0.8
+steps = 64
